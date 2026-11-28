@@ -535,7 +535,7 @@ else:
 ```
 
 ## Sample Output
-<img width="448" height="68" alt="image" src="https://github.com/user-attachments/assets/ddaf9442-0294-4c59-850c-198bccc1b3ab" />
+<img width="448" height="68" alt="image" src="https://github.com/user-attachments/assets/ddaf9442-0294-4c59-850c-198bccc1b3ab"/>
 
 
 [Back to Index](#index)
